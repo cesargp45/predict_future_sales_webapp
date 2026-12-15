@@ -1,0 +1,31 @@
+# Identidad visual: paleta sobria (azul petróleo + terracota) con
+# variante clara y oscura. Se cambia desde el menú ⋮ -> Settings.
+
+[server]
+port = 8501
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+font = "sans serif"
+
+[theme.light]
+primaryColor = "#2A6F97"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F5F8"
+textColor = "#1F2933"
+
+[theme.light.sidebar]
+backgroundColor = "#EAF0F5"
+
+[theme.dark]
+primaryColor = "#6FB1D9"
+backgroundColor = "#0F1419"
+secondaryBackgroundColor = "#1B232C"
+textColor = "#E4E7EB"
+
+[theme.dark.sidebar]
+backgroundColor = "#151C23"
